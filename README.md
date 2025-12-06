@@ -249,6 +249,3 @@ alif_project/
 - [SEGGER JLink](https://www.segger.com/products/debug-probes/j-link/)
 - [ARM CMSIS](https://www.arm.com/cmsis)
 
-## License
-
-This project is provided for educational and development purposes.
